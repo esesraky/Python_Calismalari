@@ -1,11 +1,11 @@
-## Python Öğrenme Çalışmaları
+# Python Öğrenme Çalışmaları
 
-## Bu Repo Neyi Kapsar?
+# Bu Repo Neyi Kapsar?
 Bu repository, Python programlama dilini öğrenirken bir kurs kapsamında yaptığım
 alıştırmaları ve örnek kodları içermektedir.
 Aşağıdaki başlıkları kapsar:
 
-## Temel Python Konuları
+# Temel Python Konuları
 - Python kurulumu ve ortam ayarları  
 - Değişkenler ve veri tipleri  
 - Matematiksel işlemler  
@@ -22,10 +22,10 @@ Aşağıdaki başlıkları kapsar:
 - Temel nesne yönelimli programlama (OOP)  
 - Basit uygulama alıştırmaları ve mini örnekler
   
-## Amaç
+# Amaç
 Python programlama dilinde temel seviyede yetkinlik kazanmak ve
 yazılım geliştirme becerilerimi ilerletmek.
 
-## Ortam
+# Ortam
 - Python 3.x
 - VS Code
