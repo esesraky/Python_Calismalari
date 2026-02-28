@@ -54,4 +54,5 @@ print(demetler[0:3]) #bu şekilde istediğimiz bir aralıktaki elemanları yazd�
 #*************
 # çoklu komut satırı için klavyeden ctrl + k + c tuşlarına basarak seçili satırları yorum satırı haline getirebiliriz. 
 # ctrl + k + u tuşlarına basarak seçili satırların yorum satırı haline getirilmesini kaldırabiliriz. 
+# ctrl ö ile iki işlem birden yapılabilir.
 #*************
