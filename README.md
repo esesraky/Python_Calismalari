@@ -5,8 +5,7 @@ Bu repository, Python programlama dilini öğrenirken bir kurs kapsamında yapt�
 alıştırmaları ve örnek kodları içermektedir.
 Aşağıdaki başlıkları kapsar:
 
-# Temel Python Konuları
-- Python kurulumu ve ortam ayarları  
+# Temel Python Konuları 
 - Değişkenler ve veri tipleri  
 - Matematiksel işlemler  
 - String (metin) işlemleri  
